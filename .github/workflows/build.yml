@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q HPDesignJetCare-Android.zip
+      - run: for f in *.zip; do unzip -oq "$f"; done
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
